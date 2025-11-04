@@ -1,0 +1,6 @@
+.git
+.gitignore
+.uv_cache/
+.venv/
+__pycache__/
+models/
